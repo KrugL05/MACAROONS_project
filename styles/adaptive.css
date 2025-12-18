@@ -1,0 +1,364 @@
+@media screen and (max-width: 1230px) {
+    .container {
+        padding: 0 15px;
+    }
+
+    .header__phone {
+        visibility: hidden;
+    }
+
+    .main__container {
+        display: block;
+    }
+
+    .main__image {
+        left: 230px;
+        bottom: 60px;
+    }
+
+    .main {
+        margin: 60px 0 108px 0;
+    }
+
+    .main__description {
+        margin-bottom: 41px;
+        max-width: 344px;
+    }
+
+    .main__image__img {
+        max-width: 542px;
+        max-height: 438px;
+        width: 100%;
+    }
+
+    .pros__container {
+        display: block;
+        align-items: center;
+        text-align: center;
+    }
+
+    .pros__image {
+        margin: 40px 0;
+    }
+
+    .pros__image__img {
+        justify-self: center;
+        max-width: 302px;
+        max-height: 183px;
+    }
+
+    .pros__content {
+        max-width: 100%;
+        justify-self: center;
+        justify-items: center;
+    }
+
+    .pros__title {
+        max-width: 470px;
+    }
+
+    .pros__description {
+        max-width: 665px;
+    }
+
+
+}
+
+@media screen and (max-width: 1075px) {
+    .pros__pointsUl {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, auto);
+        row-gap: 60px;
+        column-gap: 80px;
+        justify-items: center;
+        align-items: start;
+        list-style: none;
+        margin: 0 auto;
+        padding: 0;
+        max-width: 550px;
+    }
+
+    .pros__pointsLi {
+        text-align: center;
+        max-width: 320px;
+    }
+
+    .circle {
+        margin: 0 auto 15px auto;
+    }
+
+    .pros__pointsLi__description {
+        max-width: 206px;
+    }
+
+    .products__range {
+        display: flex;
+        justify-content: space-evenly;
+        max-width: 550px;
+        margin: 0 auto;
+    }
+
+    .slick-slider .slick-arrow.slick-prev {
+        left: -20px;
+    }
+
+    .slick-slider .slick-arrow.slick-next {
+        right: -30px;
+    }
+
+    .product {
+        max-width: 263px;
+    }
+
+
+    .product__btn {
+        margin-left: 25px;
+    }
+
+    .product__info {
+        max-width: 57px;
+    }
+
+    .order__container {
+        flex-direction: row-reverse;
+        max-width: 550px;
+    }
+
+    .order__images {
+        position: relative;
+        top: 226px;
+        left: 10px;
+    }
+
+    .order__macaroons {
+        max-width: 352px;
+    }
+
+    .strawberry2 {
+        right: 70px;
+        top: 200px;
+    }
+
+    .present__circle {
+        bottom: 15px;
+        width: 75px;
+        height: 75px;
+    }
+
+
+
+}
+
+@media screen and (max-width: 634px) {
+    .menu {
+        display: none;
+    }
+
+    .header__phone {
+        display: none;
+    }
+
+    .header__burger {
+        display: block;
+    }
+
+    .main__container {
+        display: flex;
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+    }
+
+    .main__image {
+        left: -20px;
+        bottom: -30px;
+    }
+
+    .main__image__img {
+        max-width: 250px;
+        max-height: 207px;
+        width: 100%;
+    }
+
+    .main__circle__container {
+        position: absolute;
+        display: inline-block;
+        margin: 140px;
+    }
+
+    @keyframes pulse {
+        0% {
+            transform: translate(-50%, -50%) scale(1);
+            opacity: 0.8;
+            width: 100px;
+            height: 100px;
+            z-index: -1;
+        }
+        50% {
+            opacity: 0.4;
+            z-index: -1;
+        }
+        100% {
+            transform: translate(-50%, -50%) scale(1.8);
+            opacity: 0;
+            width: 240px;
+            height: 240px;
+            z-index: -1;
+        }
+    }
+
+    .main__description {
+        max-width: 100%;
+    }
+
+    .main__title {
+        font-size: 32px;
+    }
+
+    .products__title {
+        font-size: 35px;
+    }
+
+    .products__range {
+        grid-template-columns: 1fr;
+        grid-column-gap: 29px;
+        grid-row-gap: 136px;
+        justify-items: center;
+    }
+
+    .order{
+        position: relative;
+        align-items: center;
+    }
+
+    .order__macaroons{
+        display: none;
+    }
+
+    .strawberry2 {
+        display: none;
+    }
+
+    .order__images{
+        position: absolute;
+    }
+
+    .strawberry1 {
+        top: -135px;
+        left: 404px;
+        max-width: 70px;
+    }
+
+    .order__title {
+        font-size: 30px;
+    }
+
+    .order__description {
+        font-size: 16px;
+    }
+
+    .order__form__choice__input {
+        width: 100%;
+    }
+
+    .order__form__name__input {
+        width: 100%;
+    }
+
+    .order__form__phone__input {
+        width: 100%;
+    }
+
+    .order__form__btn {
+        width: 100%;
+    }
+
+    .footer__container {
+        flex-direction: column;
+        text-align: center;
+        position: relative;
+    }
+
+    .footer__logo{
+        order: 0;
+        margin-bottom: 40px ;
+    }
+
+    .footer .number{
+        order: 1;
+        margin-bottom: 40px;
+    }
+
+    .instagram{
+        order: 2;
+    }
+
+    .footer__rights__rights {
+        order: 4;
+    }
+
+    .menu.open{
+        display: flex;
+        align-items: center;
+        z-index: 2;
+    }
+
+    .menu .close{
+        display: block;
+        width: 24px;
+        height: 24px;
+        fill: #eba8b1;
+        position: absolute;
+        top: 20px;
+        left: 20px;
+    }
+
+    .menu {
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        top: 0;
+        left: 0;
+        background: #000000c9;
+    }
+
+    .menu::before{
+        filter: blur(100px);
+    }
+
+    .menu__list{
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        margin: 0 auto;
+    }
+
+    .menu__item{
+        margin: 20px 0;
+    }
+
+    .pros__pointsUl {
+        max-width: 400px;
+    }
+
+    .menu__link{
+        text-decoration: none;
+        font-size: 30px;
+        color: #eba8b1;
+    }
+
+    .footer__rights{
+        display: contents;
+    }
+
+    .slick-slider .slick-arrow.slick-prev {
+        left: 0;
+    }
+
+    .slick-slider .slick-arrow.slick-next {
+        right: 0;
+    }
+
+}
